@@ -1,26 +1,45 @@
 # Technical Fluency Lab
 
-Get hands-on experience with the complex technologies you market.
+**Get hands-on experience with the complex technologies you market.**
 
-I built this lab for product marketers who want to try the tools, follow a technical conversation, and ask better questions in customer interviews.
+As product marketers, we're expected to understand the technology, the competitive landscape, the people who use it, and the problems it solves. But how often do we actually get to experience the technology ourselves?
 
-**[Take the interactive tour](https://alexa-sevilla.github.io/technical-fluency-lab/?tour=1)** · [Explore the full lab](https://alexa-sevilla.github.io/technical-fluency-lab/)
+I built the Technical Fluency Lab to help bridge that gap.
 
-## What you’ll try
+Explore technical concepts, experiment with tools, understand practitioner workflows, and connect what you learn to the work you do as a product marketer.
 
-Start in **Observability & SRE**. Send a sample API request, change one parameter, and see what comes back. Then follow a fictional checkout slowdown through a trace that shows where one shopper’s request spent its time.
+**[Take the interactive tour](https://alexa-sevilla.github.io/technical-fluency-lab/?tour=1)** · [Launch the lab](https://alexa-sevilla.github.io/technical-fluency-lab/)
 
-Here’s where that context helps in a customer interview. When an engineer says, “We used traces to find the bottleneck,” you can ask, **“What could you see in the trace that the dashboard didn’t tell you?”** That’s the kind of detail that makes a customer story worth reading.
+## What you'll learn
 
-## Inside the lab
+- Understand how complex technologies work and fit together.
+- Navigate technical terminology and industry acronyms.
+- Explore competitive and complementary technologies.
+- Get hands-on experience through guided exercises.
+- Understand the challenges practitioners face.
+- Translate technical capabilities into meaningful differentiation and business value.
 
-- **Four tracks** cover Observability & SRE, Application Security Testing, Infrastructure as Code, and AI Agents & MCP.
-- **Six modules per track** walk through concepts, architecture, tools, a shared API exercise, a failure scenario, and a positioning brief.
-- **An expandable glossary** explains the acronyms in each track.
-- **Progress tracking** saves completed modules in your browser. You can export a JSON summary for each learning path.
+## Available learning tracks
 
-The API exercise uses Postman Echo, an external service. Use the sample values and keep customer data and credentials out of requests.
+| Technology | Explore |
+|---|---|
+| Observability & SRE | Logs, metrics, traces, and incident investigation |
+| Application Security Testing | Vulnerabilities, testing methodologies, and developer workflows |
+| Infrastructure as Code | Provisioning, configuration, and infrastructure automation |
+| AI Agents & MCP | Agentic workflows, tool integration, and context |
 
-## Run locally
+## How it works
 
-Download `index.html` and open it in a browser. The lessons require no installation. Sending the sample requests requires an internet connection.
+Choose a technology, your current familiarity, and your learning goal. Work through six interactive modules at your own pace.
+
+Your progress is saved locally in your browser.
+
+## Why I built this
+
+I've spent my career marketing complex enterprise technologies. I've also found that some of my best marketing insights come from rolling up my sleeves and experiencing the technology firsthand.
+
+This is an ongoing experiment in making technical learning more accessible to product marketers.
+
+Feedback, ideas, and suggestions for future learning tracks are welcome.
+
+**Curiosity is a competitive advantage.** 💜
