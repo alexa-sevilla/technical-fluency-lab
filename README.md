@@ -8,7 +8,7 @@ I built the Technical Fluency Lab to help bridge that gap.
 
 Explore technical concepts, experiment with tools, understand practitioner workflows, and connect what you learn to the work you do as a product marketer.
 
-**[Take the interactive tour](https://alexa-sevilla.github.io/technical-fluency-lab/?tour=1)** · [Launch the lab](https://alexa-sevilla.github.io/technical-fluency-lab/)
+**[🚀 Launch the Technical Fluency Lab](https://alexa-sevilla.github.io/technical-fluency-lab/)**
 
 ## What you'll learn
 
